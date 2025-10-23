@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Đăng ký CV</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="script.js"></script>
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Đăng ký CV</h2>
+
+    <label>Họ và tên</label>
+    <input type="text" id="hoTen">
+
+    <label>Địa chỉ</label>
+    <input type="text" id="diaChi">
+
+    <label>Điện thoại</label>
+    <input type="text" id="dienThoai">
+
+    <label>Email</label>
+    <input type="email" id="email">
+
+    <label>Nghề nghiệp</label>
+    <input type="text" id="ngheNghiep">
+
+    <label>Ảnh đại diện</label>
+    <input type="file" id="anhDaiDien">
+
+    <h3>Kỹ năng</h3>
+    <input type="text" id="tenKyNang" placeholder="Tên kỹ năng...">
+    <input type="number" id="mucDo" placeholder="Mức độ (%)" min="0" max="100">
+    <button id="themKyNang">Thêm kỹ năng</button>
+
+    <div id="dsKyNang"></div>
+
+    <button id="dangKy">Đăng ký</button>
+  </div>
+
+  <!-- Khu vực hiển thị CV -->
+  <div id="cv" class="cv-card" style="display: none;">
+    <div class="avatar">
+      <img id="anhHienThi" src="" alt="Ảnh đại diện">
+    </div>
+
+    <div class="info">
+      <h2 id="outTen"></h2>
+      <p><i class="fa-solid fa-briefcase"></i> <span id="outNghe"></span></p>
+      <p><i class="fa-solid fa-location-dot"></i> <span id="outDiaChi"></span></p>
+      <p><i class="fa-solid fa-envelope"></i> <span id="outEmail"></span></p>
+      <p><i class="fa-solid fa-phone"></i> <span id="outDienThoai"></span></p>
+    </div>
+
+    <div class="skills">
+      <h3>Kỹ năng</h3>
+      <div id="outKyNang"></div>
+    </div>
+  </div>
+
+</body>
+</html>

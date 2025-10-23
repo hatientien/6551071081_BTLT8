@@ -1,0 +1,123 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #e9f7fb;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  background: white;
+  padding: 20px;
+  width: 350px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input, button {
+  width: 100%;
+  padding: 6px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background-color: teal;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #007b7b;
+}
+
+/* CV hiển thị */
+.cv-card {
+  background-color: white;
+  width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
+  overflow: hidden;
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+.avatar img {
+  width: 150px;
+  height: 150px;
+  margin-top: 15px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.info {
+  padding: 10px 25px;
+  text-align: left;
+}
+
+.info h2 {
+  margin-bottom: 5px;
+  font-size: 22px;
+  text-align: center;
+}
+
+.info p {
+  margin: 6px 0;
+  color: #444;
+  font-size: 15px;
+}
+
+.info i {
+  color: teal;
+  margin-right: 8px;
+}
+
+/* Phần kỹ năng */
+.skills {
+  text-align: left;
+  padding: 0 25px;
+}
+
+.skills h3 {
+  color: teal;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #d9d9d9;
+  padding-bottom: 5px;
+}
+
+.skill {
+  margin-bottom: 12px;
+}
+
+.skill p {
+  margin: 0 0 4px 0;
+  font-size: 14px;
+}
+
+.progress {
+  width: 100%;
+  height: 10px;
+  background-color: #d9d9d9;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  background-color: teal;
+  height: 100%;
+  text-align: right;
+  color: white;
+  font-size: 12px;
+  line-height: 10px;
+  padding-right: 5px;
+}
